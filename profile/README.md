@@ -9,7 +9,7 @@ We proudly develop:
 -  **WordPress Website Themes**: Beautiful, responsive, and performance-optimized themes for your digital footprint.
 -  **Android & iOS Mobile Apps**: Engaging, user-friendly mobile applications for both major platforms.
 
-## 🛠️ Our Expertise
+## Our Expertise
 - ERP Development & Customization
 - Web Design & Development 
 - Mobile App Development
